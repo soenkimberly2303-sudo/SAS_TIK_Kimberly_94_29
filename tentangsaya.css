@@ -1,0 +1,129 @@
+
+h2{
+    background-color: hsl(0, 0%, 100%);
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font-weight: bold;
+}
+h1 {
+    display: inline-block;
+    background-color: hsl(308, 100%, 83%);
+    color: #b717a7;
+    padding: 12px 25px;
+    border: 3px solid #a82076;
+    border-radius: 15px;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 20px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+h1:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+div.biodata{
+    margin: 30px auto;
+    width: 85%;
+    background-color: #004c86;
+    color: aliceblue;
+    padding: 40px;
+    border-radius: 15px;
+}
+div.content{ 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
+div.foto{
+    position: relative;
+    width: 250px;
+    height: 350px;
+    overflow: hidden;
+    border-radius: 15px;
+    cursor: pointer; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid rgb(0, 214, 164);
+    padding: 0;
+}
+div.foto img{
+    position: absolute;
+    width : 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.5s ease, opacity 0.5s ease;
+}
+.foto img.top{
+    opacity: 1;
+    z-index: 2;
+}
+.foto:hover img.top{
+    opacity: 0;
+    transform: scale(1.1);
+}
+.foto img.bottom{
+    opacity: 1;
+    z-index: 1;
+}
+
+.saya {
+    width: 85%;
+    margin: 30px auto;
+    padding: 40px 60px;
+    background-color: #004c86;
+    color: aliceblue;
+    border-radius: 25px;
+    box-sizing: border-box;
+}
+
+.saya h1 {
+    display: inline-block;
+    background-color: hsl(308, 100%, 83%);
+    color: #b717a7;
+    padding: 12px 25px;
+    border: 3px solid #a82076;
+    border-radius: 15px;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 20px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.saya h1:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+.saya p {
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: justify;
+    text-indent: 40px;
+    margin: 0;
+}
+
+.footer-SDGS {
+    background-color: #f88cce;
+    text-align: center;
+    padding: 10px;
+    color: rgb(0, 0, 0);
+    font-family: 'Fredoka', sans-serif;
+    font-size: 20px;
+}

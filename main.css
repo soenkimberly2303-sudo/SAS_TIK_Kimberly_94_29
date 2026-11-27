@@ -1,0 +1,294 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
+
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #ffb0e1;
+    background-image: url("back.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: 'Fredoka', sans-serif;
+}
+.header {
+    background-image: url("Bird.jpg.jpg");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 335px;
+    margin: 0;
+    padding: 0;
+}
+
+.topnav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    background-color: rgb(3, 41, 117);
+    padding: 15px;
+}
+
+.topnav a {
+    display: block;
+    border-radius: 20px;
+    overflow: hidden;
+    line-height: 0;
+    outline: 4px solid transparent;
+    outline-offset: 0px;
+    transition: outline-color 0.3s ease;
+}
+
+.topnav a:hover {
+    outline-color: #ff76b6;
+}
+
+.topnav img {
+    width: 170px;
+    height: 60px;
+    object-fit: cover;
+    display: block;
+    transition: 0.3s;
+    border-radius: 15px;
+}
+
+.topnav img:hover {
+    transform: scale(1.08);
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: -4%;
+    background-color: rgb(50, 74, 152);
+    min-width: 160px;
+    z-index: 10;
+    border-radius: 15px;
+    padding: 15px;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.dropdown-content a {
+    display: block;
+    border-radius: 20px;
+    overflow: hidden;
+    line-height: 0;
+    transition: box-shadow 0.3s ease;
+}
+
+.dropdown-content a:hover {
+    box-shadow: 0 0 0 4px white;
+}
+
+.dropdown-content img {
+    width: 160px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.dropdown:hover .dropdown-content {
+    display: flex;
+}
+
+.Salam-Redaksi {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 30px 4%;
+}
+
+.Salam {
+    flex: 1;
+    background-color: #004c86;
+    padding: 50px 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.Salam p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+.title{
+    display: inline-block;
+    background-color: hsl(308, 100%, 83%);
+    color: #b717a7;
+    padding: 12px 25px;
+    border: 3px solid #a82076;
+    border-radius: 15px;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 20px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.title:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+.Gambar {
+    width: 31%;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    gap: 14px;
+}
+
+.Gambar img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    border-radius: 15px;
+    box-sizing: border-box;
+    border: 4px solid #002679;
+    padding: 0;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.Gambar img:hover {
+    transform: scale(1.05);
+    border-color: #ff9d41;
+}
+
+.judul {
+    display: inline-block;
+    background-color: hsl(308, 100%, 83%);
+    color: #b717a7;
+    padding: 12px 25px;
+    border: 3px solid #a82076;
+    border-radius: 15px;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 20px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.judul:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+.penjelasan {
+    background-color: #004c86;
+    color: rgb(255, 255, 255);
+    margin: 0px 4%;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.penjelasan p {
+    font-size: 19px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+.kotak {
+    background-color: #004c86;
+    padding: 40px;
+    border-radius: 20px;
+    margin: 30px 4%;
+}
+
+.tujuan {
+    display: inline-block;
+    background-color: hsl(308, 100%, 83%);
+    color: #b717a7;
+    padding: 12px 25px;
+    border: 3px solid #a82076;
+    border-radius: 15px;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 20px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.tujuan:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+.daftar-SDGs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5%;
+}
+
+.kartu-SDGS {
+    border: 4px solid rgb(0, 214, 164);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    position: relative;
+}
+
+.kartu-SDGS img {
+    width: 100%;
+    height: 105%;
+    display: block;
+}
+
+.kartu-SDGS .gambar-hover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.kartu-SDGS:hover .gambar-hover {
+    opacity: 1;
+}
+
+.footer-SDGS {
+    background-color: #f88cce;
+    text-align: center;
+    padding: 10px;
+    color: rgb(0, 0, 0);
+    font-family: 'Fredoka', sans-serif;
+    font-size: 20px;
+}

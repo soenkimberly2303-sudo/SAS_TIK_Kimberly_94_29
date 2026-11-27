@@ -1,0 +1,780 @@
+div.box {
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 40px;
+    padding: 40px;
+    background-color: #004c86;
+    border-radius: 25px;
+    box-sizing: border-box;
+}
+
+div.Pengertian {
+    flex: 1;
+    color: rgb(255, 255, 255);
+    min-width: 0;
+}
+
+div.Pengertian h1 {
+    display: inline-block;
+    background-color: hsl(308, 100%, 83%);
+    color: #b717a7;
+    padding: 15px 25px;
+    border: 3px solid #a82076;
+    border-radius: 15px;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 20px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+div.Pengertian h1:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Pengertian p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+div.Program h2 {
+    display: inline-block;
+    background-color: hsl(26, 100%, 83%);
+    color: #df6e3e;
+    padding: 15px 25px;
+    border: 3px solid #a86b20;
+    border-radius: 15px;
+    font-size: 35px;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 25px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+div.Program h2:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Program h3 {
+    margin: 0 0 16px 0;
+    font-size: 24px;
+    color: hsl(22, 100%, 79%); 
+    text-align: center;
+}
+
+div.Program p {
+    color: #ffffff;
+    font-size: 18.5px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+div.gambar {
+    width: 600px;
+    max-width: 96%;
+    height: auto;
+    margin: 10px auto;
+    border-radius: 15px;
+    border: 3px solid rgb(0, 214, 164);
+    box-shadow: 0 6px 18px rgb(0, 214, 164);
+    overflow: hidden;
+    transition: all 0.25s ease;
+    gap: 16px;
+}
+
+div.gambar img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+div.gambar :hover {
+    border-color: #d1e1ff;
+    transform: scale(1.02);
+}
+
+div.Hubungan h2 {
+    display: inline-block;
+    background-color: hsl(26, 100%, 83%);
+    color: #df6e3e;
+    padding: 15px 25px;
+    border: 3px solid #a86b20;
+    border-radius: 15px;
+    font-size: 35px;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 25px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+div.Hubungan h2:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Hubungan p {
+    color: #ffffff;
+    font-size: 18.5px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+div.box-dua {
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 40px;
+    padding: 40px;
+    background-color: #004c86;
+    border-radius: 25px;
+    box-sizing: border-box;
+}
+
+div.Penjelasan {
+    flex: 1;
+    color: rgb(255, 255, 255);
+    min-width: 0;
+}
+
+div.Penjelasan h1 {
+    display: inline-block;
+    background-color: hsl(308, 100%, 83%);
+    color: #b717a7;
+    padding: 15px 25px;
+    border: 3px solid #a82076;
+    border-radius: 15px;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 20px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+div.Penjelasan h1:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Penjelasan p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+div.Regional h2 {
+    display: inline-block;
+    background-color: hsl(26, 100%, 83%);
+    color: #df6e3e;
+    padding: 15px 25px;
+    border: 3px solid #a86b20;
+    border-radius: 15px;
+    font-size: 35px;
+    margin-bottom: 20px;
+    display: table;
+    margin: -20px auto 25px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+div.Regional h2:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Regional h3 {
+    margin: 0 0 16px 0;
+    font-size: 24px;
+    color: hsl(22, 100%, 79%); 
+    text-align: center;
+}
+
+div.Regional p {
+    color: #ffffff;
+    font-size: 18.5px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+div.foto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 0px;
+}
+
+div.foto img {
+    width: 45%;
+    height: 400px;
+    object-fit: cover;
+    border: 4px solid #00d9a6;
+    border-radius: 25px;
+    box-shadow: 0 0 20px #00d9a6;
+}
+
+div.foto :hover {
+    border-color: #d1e1ff;
+    transform: scale(1.02);
+}
+
+div.Hubungans h2 {
+    display: inline-block;
+    background-color: hsl(26, 100%, 83%);
+    color: #df6e3e;
+    padding: 15px 25px;
+    border: 3px solid #a86b20;
+    border-radius: 15px;
+    font-size: 35px;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 25px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+div.Hubungans h2:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Hubungans p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+div.Peran-Indonesia h2 {
+    display: inline-block;
+    background-color: hsl(26, 100%, 83%);
+    color: #df6e3e;
+    padding: 15px 25px;
+    border: 3px solid #a86b20;
+    border-radius: 15px;
+    font-size: 35px;
+    margin-bottom: 20px;
+    display: table;
+    margin: -30px auto 25px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+div.Peran-Indonesia h2:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Peran-Indonesia p {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+div.box-tiga {
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 40px;
+    padding: 40px;
+    background-color: #004c86;
+    border-radius: 25px;
+    box-sizing: border-box;
+}
+
+div.Pen {
+    flex: 1;
+    color: rgb(255, 255, 255);
+    min-width: 0;
+}
+
+div.Pen h1 {
+    display: inline-block;
+    background-color: hsl(308, 100%, 83%);
+    color: #b717a7;
+    padding: 15px 25px;
+    border: 3px solid #a82076;
+    border-radius: 15px;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 20px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+div.Pen h1:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Pen p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+div.Multilateral h2 {
+    display: inline-block;
+    background-color: hsl(26, 100%, 83%);
+    color: #df6e3e;
+    padding: 15px 25px;
+    border: 3px solid #a86b20;
+    border-radius: 15px;
+    font-size: 35px;
+    margin-bottom: 20px;
+    display: table;
+    margin: -20px auto 25px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+div.Multilateral h2:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Multilateral h3 {
+    margin: -10px 0 16px 0;
+    font-size: 24px;
+    color: hsl(22, 100%, 79%); 
+    text-align: center;
+}
+
+div.Multilateral p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+div.Peran-Indo h2 {
+    display: inline-block;
+    background-color: hsl(26, 100%, 83%);
+    color: #df6e3e;
+    padding: 15px 25px;
+    border: 3px solid #a86b20;
+    border-radius: 15px;
+    font-size: 35px;
+    margin-bottom: 20px;
+    display: table;
+    margin: -20px auto 25px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+div.Peran-Indo h2:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+div.Peran-Indo p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+div.Programs h2 {
+    display: inline-block;
+    background-color: hsl(26, 100%, 83%);
+    color: #df6e3e;
+    padding: 15px 25px;
+    border: 3px solid #a86b20;
+    border-radius: 15px;
+    font-size: 35px;
+    margin-bottom: 20px;
+    display: table;
+    margin: -20px auto 25px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+div.Programs h2:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Programs h3 {
+    margin: -10px 0 16px 0;
+    font-size: 24px;
+    color: hsl(22, 100%, 79%); 
+    text-align: center;
+}
+
+div.Programs p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+div.pics {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 0px;
+}
+
+div.pics img {
+    width: 45%;
+    height: 400px;
+    object-fit: cover;
+    border: 4px solid #00d9a6;
+    border-radius: 25px;
+    box-shadow: 0 0 20px #00d9a6;
+}
+
+div.pics :hover {
+    border-color: #d1e1ff;
+    transform: scale(1.02);
+}
+
+div.Hubs h2 {
+    display: inline-block;
+    background-color: hsl(26, 100%, 83%);
+    color: #df6e3e;
+    padding: 15px 25px;
+    border: 3px solid #a86b20;
+    border-radius: 15px;
+    font-size: 35px;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 25px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+div.Hubs h2:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Hubs p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+div.box-empat {
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 40px;
+    padding: 40px;
+    background-color: #004c86;
+    border-radius: 25px;
+    box-sizing: border-box;
+}
+
+div.Internasional {
+    flex: 1;
+    color: rgb(255, 255, 255);
+    min-width: 0;
+}
+
+div.Internasional h1 {
+    display: inline-block;
+    background-color: hsl(308, 100%, 83%);
+    color: #b717a7;
+    padding: 15px 25px;
+    border: 3px solid #a82076;
+    border-radius: 15px;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 20px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+div.Internasional h1:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Internasional p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+div.Keterlibatan h2 {
+    display: inline-block;
+    background-color: hsl(26, 100%, 83%);
+    color: #df6e3e;
+    padding: 15px 25px;
+    border: 3px solid #a86b20;
+    border-radius: 15px;
+    font-size: 35px;
+    margin-bottom: 20px;
+    display: table;
+    margin: -15px auto 25px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+div.Keterlibatan h2:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Keterlibatan p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+div.Hub h2 {
+    display: inline-block;
+    background-color: hsl(26, 100%, 83%);
+    color: #df6e3e;
+    padding: 15px 25px;
+    border: 3px solid #a86b20;
+    border-radius: 15px;
+    font-size: 35px;
+    margin-bottom: 20px;
+    display: table;
+    margin: -15px auto 25px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+div.Hub h2:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Hub p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+div.gambs {
+    width: 600px;
+    max-width: 96%;
+    height: auto;
+    margin: -20px auto;
+    border-radius: 15px;
+    border: 3px solid rgb(0, 214, 164);
+    box-shadow: 0 6px 18px rgb(0, 214, 164);
+    overflow: hidden;
+    transition: all 0.25s ease;
+    gap: 16px;
+}
+
+div.gambs img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+div.gambs :hover {
+    border-color: #d1e1ff;
+    transform: scale(1.02);
+}
+
+div.box-lima {
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 40px;
+    padding: 40px;
+    background-color: #004c86;
+    border-radius: 25px;
+    box-sizing: border-box;
+}
+
+div.Jawaban {
+    flex: 1;
+    color: rgb(255, 255, 255);
+    min-width: 0;
+}
+
+div.Jawaban h1 {
+    display: inline-block;
+    background-color: hsl(308, 100%, 83%);
+    color: #b717a7;
+    padding: 15px 25px;
+    border: 3px solid #a82076;
+    border-radius: 15px;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 20px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+div.Jawaban h1:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Jawaban p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+div.Jaws {
+    flex: 1;
+    color: rgb(255, 255, 255);
+    min-width: 0;
+}
+
+div.Jaws h1 {
+    display: inline-block;
+    background-color: hsl(308, 100%, 83%);
+    color: #b717a7;
+    padding: 15px 25px;
+    border: 3px solid #a82076;
+    border-radius: 15px;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: table;
+    margin: -30px auto 20px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+div.Jaws h1:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Jaws p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+.footer-SDGS {
+    background-color: #f88cce;
+    text-align: center;
+    padding: 10px;
+    color: rgb(0, 0, 0);
+    font-family: 'Fredoka', sans-serif;
+    font-size: 20px;
+}

@@ -1,0 +1,355 @@
+div.box {
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 40px;
+    padding: 40px;
+    background-color: #004c86;
+    border-radius: 25px;
+    box-sizing: border-box;
+}
+
+div.Pengertian {
+    flex: 1;
+    color: rgb(255, 255, 255);
+    min-width: 0;
+}
+
+div.Pengertian h1 {
+    display: inline-block;
+    background-color: hsl(308, 100%, 83%);
+    color: #b717a7;
+    padding: 15px 25px;
+    border: 3px solid #a82076;
+    border-radius: 15px;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 20px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+div.Pengertian h1:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Pengertian p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+div.Pengertian {
+    flex: 1;
+    color: rgb(255, 255, 255);
+    min-width: 0;
+}
+
+div.Pembangunan-Konvensional h1 {
+    display: inline-block;
+    background-color: hsl(308, 100%, 83%);
+    color: #b717a7;
+    padding: 15px 25px;
+    border: 3px solid #a82076;
+    border-radius: 15px;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 20px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+div.Pembangunan-Konvensional h1:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Pembangunan-Konvensional p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+div.Tujuan {
+    width: 90%;
+    margin: 0px auto;
+}
+
+div.Tujuan h1 {
+    display: inline-block;
+    background-color: hsl(26, 100%, 83%);
+    color: #df6e3e;
+    padding: 15px 25px;
+    border: 3px solid #a86b20;
+    border-radius: 15px;
+    font-size: 35px;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 20px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+div.Tujuan h1:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.tujuan-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+}
+
+div.tujuan-tujuan {
+    flex: 1;
+    background-color: #ffe8f0;
+    border: 4px solid rgb(0, 214, 164);
+    border-radius: 20px;
+    overflow: hidden;
+    text-align: center;
+    transition: all 0.4s ease;
+}
+
+div.tujuan-tujuan img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+div.tujuan-tujuan p {
+    color: #4b4055;
+    font-size: 16px;
+    line-height: 1.6;
+    padding: 0 20px 20px;
+}
+
+div.tujuan-tujuan:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 10px 25px rgba(214, 51, 132, 0.3);
+    border-color: #0055d3;
+}
+
+div.Tolak-Ukur h1 {
+    display: inline-block;
+    background-color: hsl(26, 100%, 83%);
+    color: #df6e3e;
+    padding: 15px 25px;
+    border: 3px solid #a86b20;
+    border-radius: 15px;
+    font-size: 35px;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 20px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+div.Tolak-Ukur h1:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Tolak-Ukur p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+div.dampak-container {
+    display: flex;
+    gap: 30px;
+    width: 100%;
+    align-items: stretch;
+}
+
+div.dampak {
+    flex: 1;
+    background-color: rgb(212, 74, 150);
+    padding: 30px;
+    border-radius: 20px;
+    border: 5px solid rgb(0, 214, 164);
+    color: white;
+    box-sizing: border-box;
+}
+
+div.dampak h2 {
+    display: inline-block;
+    background-color: hsl(26, 100%, 83%);
+    color: #df6e3e;
+    padding: 15px 25px;
+    border: 3px solid #a86b20;
+    border-radius: 15px;
+    font-size: 35px;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 20px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+div.dampak h2:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.dampak p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+div.box-dua {
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0px;
+    padding: 40px;
+    background-color: #004c86;
+    border-radius: 25px;
+    box-sizing: border-box;
+}
+
+div.Pembangunan-Berkelanjutan h1 {
+    display: inline-block;
+    background-color: hsl(308, 100%, 83%);
+    color: #b717a7;
+    padding: 15px 25px;
+    border: 3px solid #a82076;
+    border-radius: 15px;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 20px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+div.Pembangunan-Berkelanjutan h1:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Pembangunan-Berkelanjutan p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+div.tiga-pilar h1 {
+    display: inline-block;
+    background-color: hsl(26, 100%, 83%);
+    color: #df6e3e;
+    padding: 15px 25px;
+    border: 3px solid #a86b20;
+    border-radius: 15px;
+    font-size: 35px;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 20px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+div.tiga-pilar h1:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.tiga-pilar p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+div.tiga-pilar .highlight {
+    background-color: hsl(218, 81%, 57%); 
+    color: #ffffff;                      
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: all 0.2s ease;
+}
+
+div.Gambar {
+    text-align: center;
+    margin-top: 25px;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+img.ilustrasi {
+    width: 780px;          
+    max-width: 95%;       
+    height: auto;
+    border-radius: 15px;
+    border: 3px solid rgb(0, 214, 164);
+    box-shadow: 0 6px 18px rgb(0, 214, 164);
+    transition: all 0.25s ease;
+}
+
+div.ilustrasi:hover {
+    border-color: #d1e1ff;
+    transform: scale(1.02);
+}
+
+.footer-SDGS {
+    background-color: #f88cce;
+    text-align: center;
+    padding: 10px;
+    color: rgb(0, 0, 0);
+    font-family: 'Fredoka', sans-serif;
+    font-size: 20px;
+}

@@ -1,0 +1,395 @@
+div.box {
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 40px;
+    padding: 40px;
+    background-color: #004c86;
+    border-radius: 25px;
+    box-sizing: border-box;
+}
+
+div.Pengertian {
+    flex: 1;
+    color: rgb(255, 255, 255);
+    min-width: 0;
+}
+
+div.Pengertian h1 {
+    display: inline-block;
+    background-color: hsl(308, 100%, 83%);
+    color: #b717a7;
+    padding: 15px 25px;
+    border: 3px solid #a82076;
+    border-radius: 15px;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 20px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+div.Pengertian h1:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Pengertian h2 {
+    margin: 0 0 16px 0;
+    font-size: 24px;
+    color: hsl(22, 100%, 79%); 
+    text-align: center;
+}
+
+div.Pengertian p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+div.Why h2 {
+    display: inline-block;
+    background-color: hsl(26, 100%, 83%);
+    color: #df6e3e;
+    padding: 15px 25px;
+    border: 3px solid #a86b20;
+    border-radius: 15px;
+    font-size: 35px;
+    margin-bottom: 20px;
+    display: table;
+    margin: -30px auto 25px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+div.Why h2:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Why p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+div.gambar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 900px;
+    max-width: 96%;
+    margin: 10px auto;
+    padding: 15px;
+    border-radius: 15px;
+    border: 3px solid rgb(0, 214, 164);
+    box-shadow: 0 6px 18px rgb(0, 214, 164);
+    box-sizing: border-box;
+}
+
+div.gambar img {
+    width: calc(50% - 10px);
+    height: 350px;
+    object-fit: contain;
+    display: block;
+    background: transparent;
+    transition: all 0.25s ease;
+}
+
+div.gambar img:hover {
+    transform: scale(1.03);
+}
+
+div.box-dua {
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 40px;
+    padding: 40px;
+    background-color: #004c86;
+    border-radius: 25px;
+    box-sizing: border-box;
+}
+
+div.Kerja {
+    flex: 1;
+    color: rgb(255, 255, 255);
+    min-width: 0;
+}
+
+div.Kerja h1 {
+    display: inline-block;
+    background-color: hsl(308, 100%, 83%);
+    color: #b717a7;
+    padding: 15px 25px;
+    border: 3px solid #a82076;
+    border-radius: 15px;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 20px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+div.Kerja h1:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Kerja p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+div.gambs {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 0px;
+}
+
+div.gambs img {
+    width: 80%;
+    height: 400px;
+    object-fit: cover;
+    border: 4px solid #00d9a6;
+    border-radius: 25px;
+    box-shadow: 0 0 20px #00d9a6;
+}
+
+div.gambs :hover {
+    border-color: #d1e1ff;
+    transform: scale(1.02);
+}
+
+div.box-ketiga {
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 40px;
+    padding: 40px;
+    background-color: #004c86;
+    border-radius: 25px;
+    box-sizing: border-box;
+}
+
+div.Kerjas {
+    flex: 1;
+    color: rgb(255, 255, 255);
+    min-width: 0;
+}
+
+div.Kerjas h1 {
+    display: inline-block;
+    background-color: hsl(308, 100%, 83%);
+    color: #b717a7;
+    padding: 15px 25px;
+    border: 3px solid #a82076;
+    border-radius: 15px;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 20px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+div.Kerjas h1:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Kerjas h2 {
+    margin: 0 0 16px 0;
+    font-size: 24px;
+    color: hsl(22, 100%, 79%); 
+    text-align: center;
+}
+div.Kerjas p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+div.Kerjas h3 .highlight {
+    background-color: hsl(218, 81%, 57%); 
+    color: #ffffff;     
+    font-size: 25px;                 
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: all 0.2s ease;
+}
+
+div.box-keempat {
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 40px;
+    padding: 40px;
+    background-color: #004c86;
+    border-radius: 25px;
+    box-sizing: border-box;
+}
+
+div.Aksi {
+    flex: 1;
+    color: rgb(255, 255, 255);
+    min-width: 0;
+}
+
+div.Aksi h1 {
+    display: inline-block;
+    background-color: hsl(308, 100%, 83%);
+    color: #b717a7;
+    padding: 15px 25px;
+    border: 3px solid #a82076;
+    border-radius: 15px;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 20px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+div.Aksi h1:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Aksi p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+div.Belajar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 0px;
+}
+
+div.Belajar img {
+    width: 80%;
+    height: 400px;
+    object-fit: cover;
+    border: 4px solid #00d9a6;
+    border-radius: 25px;
+    box-shadow: 0 0 20px #00d9a6;
+}
+
+div.Belajar :hover {
+    border-color: #d1e1ff;
+    transform: scale(1.02);
+}
+
+div.box-kelima {
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 40px;
+    padding: 40px;
+    background-color: #004c86;
+    border-radius: 25px;
+    box-sizing: border-box;
+}
+
+div.Refleksi {
+    flex: 1;
+    color: rgb(255, 255, 255);
+    min-width: 0;
+}
+
+div.Refleksi h1 {
+    display: inline-block;
+    background-color: hsl(308, 100%, 83%);
+    color: #b717a7;
+    padding: 15px 25px;
+    border: 3px solid #a82076;
+    border-radius: 15px;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 20px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+div.Refleksi h1:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Refleksi p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+.footer-SDGS {
+    background-color: #f88cce;
+    text-align: center;
+    padding: 10px;
+    color: rgb(0, 0, 0);
+    font-family: 'Fredoka', sans-serif;
+    font-size: 20px;
+}

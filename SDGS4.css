@@ -1,0 +1,419 @@
+div.box {
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    align-items: stretch;
+    gap: 40px;
+    padding: 50px;
+    background-color: #004c86;
+    border-radius: 18px;
+    box-sizing: border-box;
+    flex-direction: column;
+}
+
+div.Penjelasan {
+    flex: 1;
+    color: rgb(255, 255, 255);
+    min-width: 0;
+}
+
+div.Penjelasan h1 {
+    display: inline-block;
+    background-color: hsl(308, 100%, 83%);
+    color: #b717a7;
+    padding: 15px 25px;
+    border: 3px solid #a82076;
+    border-radius: 15px;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 20px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+div.Penjelasan h1:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Penjelasan p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+.sdgs-carousel {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.carousel-track {
+    display: flex;
+    gap: 18px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;     
+    padding: 4px 2px;
+    width: 100%;
+}
+
+.carousel-track::-webkit-scrollbar {
+    display: none;             
+}
+
+.carousel-item {
+    flex: 0 0 calc((100% - 54px) / 4); 
+    min-width: 240px;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+    transition: transform 0.25s ease;
+}
+
+.carousel-item:hover {
+    transform: scale(1.02);
+}
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    border: none;
+    background-color: #16c47f;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.carousel-btn:hover {
+    background-color: #10a368;
+    transform: translateY(-50%) scale(1.06);
+}
+
+.carousel-btn.prev {
+    left: 12px;
+}
+
+.carousel-btn.next {
+    right: 12px;
+}
+
+div.box-dua {
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 50px;
+    background-color: #004c86;
+    border-radius: 25px;
+    box-sizing: border-box;
+}
+
+ h1 {
+    display: inline-block;
+    background-color: hsl(308, 100%, 83%);
+    color: #b717a7;
+    padding: 15px 25px;
+    border: 3px solid #a82076;
+    border-radius: 15px;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 20px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+h1:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.konten-bawah {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 36px;
+    width: 100%;
+}
+
+div.Permasalahan {
+    flex: 1;
+    min-width: 0;
+    color: #ffffff;
+}
+
+div.Permasalahan h2 {
+    margin: 0 0 16px 0;
+    font-size: 24px;
+    color: hsl(22, 100%, 79%); 
+    text-align: center;
+}
+
+div.Permasalahan p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+div.gambar {
+    flex: 0 0 400px;
+    max-width: 420px
+}
+
+div.gambar img {
+    width: 98%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 4px solid rgb(0, 214, 164);
+    transition: all 0.4s ease;
+}
+
+div.gambar img:hover {
+    transform: scale(1.05);
+    border-color: #ffa246;
+    box-shadow: 0 10px 25px rgba(214, 51, 132, 0.4);
+}
+
+div.box-tiga {
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    align-items: stretch;
+    gap: 40px;
+    padding: 50px;
+    background-color: #004c86;
+    border-radius: 25px;
+    box-sizing: border-box;
+    flex-direction: column;
+}
+
+div.Pihak-terkait h1 {
+    display: inline-block;
+    background-color: hsl(308, 100%, 83%);
+    color: #b717a7;
+    padding: 15px 25px;
+    border: 3px solid #a82076;
+    border-radius: 15px;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 20px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+div.Pihak-terkait h1:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Pihak-terkait p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+div.Pihak-terkait .highlight {
+    background-color: hsl(218, 81%, 57%); 
+    color: #ffffff;                      
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: all 0.2s ease;
+}
+
+.box-empat {
+    width: 90%;
+    margin: 20px auto;
+    display: flex;
+    gap: 28px;
+    box-sizing: border-box;
+}
+
+.kartu-empat {
+    flex: 0 0 42%;
+    background-color: #004c86;
+    border-radius: 22px;
+    padding: 28px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    box-sizing: border-box;
+}
+
+.kartu-empat img {
+    display: block;
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 16px;
+    border: 2px solid #ffffff;
+}
+
+.kartu-teks {
+    flex: 1;
+    min-width: 0;
+    color: #ffffff;
+}
+
+.Solusi {
+    flex: 1 1 0%;
+    min-width: 0; 
+    background-color: #004c86;
+    padding: 30px 40px;
+    border-radius: 25px;
+    box-sizing: border-box;
+}
+
+div.Solusi h1 {
+    display: inline-block;
+    background-color: hsl(308, 100%, 83%);
+    color: #b717a7;
+    padding: 15px 25px;
+    border: 3px solid #a82076;
+    border-radius: 15px;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 20px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+div.Solusi h1:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Solusi p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+div.box-lima {
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    align-items: stretch;
+    gap: 40px;
+    padding: 50px;
+    background-color: #004c86;
+    border-radius: 25px;
+    box-sizing: border-box;
+    flex-direction: column;
+}
+div.Isi h1 {
+    display: inline-block;
+    background-color: hsl(308, 100%, 83%);
+    color: #b717a7;
+    padding: 15px 25px;
+    border: 3px solid #a82076;
+    border-radius: 15px;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: table;
+    margin: 0 auto 20px auto;
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+div.Isi h1:hover {
+    background-color: #d1e1ff;
+    border-color: #0055d3;
+    color: #070086;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+div.Isi h2 {
+    margin: 0 0 16px 0;
+    font-size: 24px;
+    color: hsl(22, 100%, 79%); 
+    text-align: center;
+}
+
+div.Isi p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: justify;
+    text-indent: 40px;
+}
+
+div.gambar-masalah {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;  
+    box-sizing: border-box;
+}
+
+div.gambar-masalah img {
+    display: block;
+    width: 100%;
+    height: 500px; 
+    object-fit: cover;
+    border-radius: 20px;
+    border: 4px solid rgb(0, 214, 164);
+    transition: all 0.4s ease;
+}
+
+div.gambar-masalah img:hover {
+    transform: scale(1.05);
+    border-color: #ffa246;
+    box-shadow: 0 10px 25px rgba(214, 51, 132, 0.4);
+}
+
+.footer-SDGS {
+    background-color: #f88cce;
+    text-align: center;
+    padding: 10px;
+    color: rgb(0, 0, 0);
+    font-family: 'Fredoka', sans-serif;
+    font-size: 20px;
+}
